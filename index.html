@@ -1,233 +1,186 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half. We propose a two-stage machine learning method that encodes the inherent and non-linear temporal data and volume characteristics of the sequential network packets using an ensemble of Long Short-Term Memory (LSTM) layers, followed by a Mixture Density Network (MDN) to model uncertainty, thus determining when an elephant flow (media stream) is being sent within 200ms of the flow starting.">
-  <meta property="og:title" content="Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming"/>
-  <meta property="og:description" content="This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half. We propose a two-stage machine learning method that encodes the inherent and non-linear temporal data and volume characteristics of the sequential network packets using an ensemble of Long Short-Term Memory (LSTM) layers, followed by a Mixture Density Network (MDN) to model uncertainty, thus determining when an elephant flow (media stream) is being sent within 200ms of the flow starting."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/RapidElephant/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/BMSB2024Overview.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming">
-  <meta name="twitter:description" content="">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.">
+  <meta name="author" content="Tony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/RapidElephant/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/RapidElephant/">
+  <meta property="og:title" content="Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming">
+  <meta property="og:description" content="This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024Overview.png">
+  <meta property="og:image:width" content="1277">
+  <meta property="og:image:height" content="590">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming">
+  <meta name="twitter:description" content="This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024Overview.png">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming">
+  <meta name="citation_author" content="Tony Orme">
+  <meta name="citation_author" content="Anthony Adeyemi-Ejeye">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Tony Orme"
+      },
+      {
+        "@type": "Person",
+        "name": "Anthony Adeyemi-Ejeye"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2024",
+    "url": "https://andrewjohngilbert.github.io/RapidElephant/",
+    "description": "This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.",
+    "image": "https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024Overview.png",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
-
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming </h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/tonyorme/" target="_blank">Tony Orme</a><sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://www.surrey.ac.uk/people/femi-adeyemi-ejeye" target="_blank"> Anthony Adeyemi-Ejeye</a><sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup></sup></span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">Unviersity of Surrey<br>19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting BMSB 2024</span>
-                
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Supplementary PDF link -->
-<!--                  <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
--->  
-                  <!-- Github link -->
-              <!--    <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              -->
-
-                
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
     </div>
   </div>
-</section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/tonyorme/" target="_blank" rel="noopener">Tony Orme</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/femi-adeyemi-ejeye" target="_blank" rel="noopener">Anthony Adeyemi-Ejeye</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue">19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB) 2024</p>
+      <div class="publication-links">
+        <a class="button" href="assets/BMSB2024.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <div class="summary-box">
+        <p><b>TL;DR: </b>This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <span><b>TL;DR: </b>This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.  </span>
      <video poster="" id="tree" controls controlsList="nofullscreen"   height="100%">
         <source src="static/videos/BMSB2024Video.mp4"
         type="video/mp4">
       </video>
-      
-      <h2 class="subtitle has-text-centered">
-      </h2>
+
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Teaser Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/BMSB2024Overview.png">
-      <h2 class="subtitle has-text-centered">
-        We present our Elephant Flow (EF) detection by comparing our results to the count-min sketch methods and determine that the ensemble-LSTM-MDN detects EFs with the same accuracy but in half the time. This is important for SDN networks as the controller's response time is significantly improved, leading to much faster re-routing of long and heavy-hitting EFs, thus reducing MF latency. By signalling EFs only to the SDN controller using a localised dedicated out-of-band server, we significantly reduce the network traffic to the SDN controller, thus further optimising network latency, as demonstrated in the image below, which shows a configuration of the ensemble-LSTM-MDN EF-Detector and how it can be used in an optimised real-life application. 
-      </h2>
+      <img src="assets/BMSB2024Overview.png" alt="We present our Elephant Flow (EF) detection by comparing our results to the count-min sketch methods and determine that the ensemble-LSTM-MDN detects EFs…" width="1277" height="590" loading="lazy">
+      <p class="figure-caption is-long">We present our Elephant Flow (EF) detection by comparing our results to the count-min sketch methods and determine that the ensemble-LSTM-MDN detects EFs with the same accuracy but in half the time. This is important for SDN networks as the controller's response time is significantly improved, leading to much faster re-routing of long and heavy-hitting EFs, thus reducing MF latency. By signalling EFs only to the SDN controller using a localised dedicated out-of-band server, we significantly reduce the network traffic to the SDN controller, thus further optimising network latency, as demonstrated in the image below, which shows a configuration of the ensemble-LSTM-MDN EF-Detector and how it can be used in an optimised real-life application.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Broadcast television traditionally employs a unidirectional transmission path to deliver low latency, high-quality media to viewers. To expand their viewing choices, audiences now demand internet OTT (Over The Top) streamed media with the same quality of experience they have become accustomed to with traditional broadcasting. Media streaming over the internet employs elephant flow characteristics and suffers long delays due to the inherent and variable latency of TCP/IP. 
-This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half. 
-
-Early detection of media streams (elephant flows) as they enter the network allows the controller in a software-defined network to re-route the elephant flows so that the probability of congestion is reduced and the latency-sensitive mice flows can be given priority. 
-
-We propose a two-stage machine learning method that encodes the inherent and non-linear temporal data and volume characteristics of the sequential network packets using an ensemble of Long Short-Term Memory (LSTM) layers, followed by a Mixture Density Network (MDN) to model uncertainty, thus determining when an elephant flow (media stream) is being sent within 200ms of the flow starting. We demonstrate that on two standard datasets, we can rapidly identify elephant flows and signal them to the controller within 200ms, improving the current count-min-sketch method that requires more than 450ms of data to achieve comparable results. 
+            Broadcast television traditionally employs a unidirectional transmission path to deliver low latency, high-quality media to viewers. To expand their viewing choices, audiences now demand internet OTT (Over The Top) streamed media with the same quality of experience they have become accustomed to with traditional broadcasting. Media streaming over the internet employs elephant flow characteristics and suffers long delays due to the inherent and variable latency of TCP/IP.
+This paper proposes to perform rapid elephant flow detection on IP networks within 200ms using a data-driven temporal sequence prediction model, reducing the existing detection time by half.
+Early detection of media streams (elephant flows) as they enter the network allows the controller in a software-defined network to re-route the elephant flows so that the probability of congestion is reduced and the latency-sensitive mice flows can be given priority.
+We propose a two-stage machine learning method that encodes the inherent and non-linear temporal data and volume characteristics of the sequential network packets using an ensemble of Long Short-Term Memory (LSTM) layers, followed by a Mixture Density Network (MDN) to model uncertainty, thus determining when an elephant flow (media stream) is being sent within 200ms of the flow starting. We demonstrate that on two standard datasets, we can rapidly identify elephant flows and signal them to the controller within 200ms, improving the current count-min-sketch method that requires more than 450ms of data to achieve comparable results.
           </p>
         </div>
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-
-
-<!-- Paper poster -->
-<!--
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="BibTeX">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Orme:BMSB24:2024,
+  author    = {Orme, Anthony and Adeyemi-Ejeye, Anthony and Gilbert, Andrew},
+  title     = {Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming},
+  booktitle = {19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting BMSB 2024},
+  year      = {2024}
+}</code></pre>
       </div>
     </div>
   </section>
-<!--End paper poster -->
--->
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Orme:BMSB24:2024,
-        AUTHOR = Orme, Anthony and Adeyemi-Ejeye, Anthony and  Gilbert, Andrew",
-        TITLE = "Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming​",
-        BOOKTITLE = "19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting BMSB 2024",
-        YEAR = "2024",
-        ​}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRapidElephant%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRapidElephant%2F&amp;text=Towards%20Rapid%20Elephant%20Flow%20Detection%20Using%20Time%20Series%20Prediction%20for%20OTT%20Streaming" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</footer>
-
-
-
-
-
-
-
-
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
